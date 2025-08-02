@@ -1,4 +1,4 @@
-FROM gitpod/workspace-base
+FROM gitpod/workspace-full-vnc
 
 ENV BUILDKIT_PROGRESS=plain
 
